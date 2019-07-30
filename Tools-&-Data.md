@@ -1,5 +1,6 @@
 ### For Today
 
+## Tools & resources
 **Data**: [Google Sheets File](https://docs.google.com/spreadsheets/d/1hbQihF-7QmbqN2njg3AJ2b9w3r0gqdPx_Hzue7k-LoI/edit#gid=0)
 
 **Data analysis - workhorse**: [Pivot charts in Google Sheets](https://docs.google.com/spreadsheets/d/1hbQihF-7QmbqN2njg3AJ2b9w3r0gqdPx_Hzue7k-LoI/edit#gid=0)
@@ -13,7 +14,13 @@
 **Data visualization - maps**: [Data Wrapper Maps](https://app.datawrapper.de/create/map)
 --> [Tutorial for symbol map](https://academy.datawrapper.de/article/114-how-to-create-a-symbol-map-in-datawrapper)
 
-**Presenting your findings: [Google Slides](https://docs.google.com/presentation/d/1hfiChGbkPLZAWg2xutqi4Wr2grtCaIz5datfn8caaww/edit?usp=sharing)
+**Presenting your findings**: [Google Slides](https://docs.google.com/presentation/d/1hfiChGbkPLZAWg2xutqi4Wr2grtCaIz5datfn8caaww/edit?usp=sharing)
+
+## About the data itself
+**What is it that you have data for?**
+* Public perception on salient issues (Google Sheets)
+* Socio-economic indicators (Google Sheets)
+* 
 
 ***
 ### For the future
