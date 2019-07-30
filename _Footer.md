@@ -1,0 +1,1 @@
+Christian Franz - Managing Director of CPC Analytics in Berlin - c.franz@cpc-analytics.com
