@@ -13,7 +13,7 @@
 **Data visualization - maps**: [Data Wrapper Maps](https://app.datawrapper.de/create/map)
 --> [Tutorial for symbol map](https://academy.datawrapper.de/article/114-how-to-create-a-symbol-map-in-datawrapper)
 
-
+**Presenting your findings: [Google Slides](https://docs.google.com/presentation/d/1hfiChGbkPLZAWg2xutqi4Wr2grtCaIz5datfn8caaww/edit?usp=sharing)
 
 ***
 ### For the future
