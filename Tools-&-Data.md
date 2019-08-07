@@ -19,12 +19,8 @@ Group 8: Anarchist - Shade 2 --> [Google folder](https://drive.google.com/drive/
 
 
 ## Tools & resources
-**Data**: [Google Sheets File](https://docs.google.com/spreadsheets/d/1hbQihF-7QmbqN2njg3AJ2b9w3r0gqdPx_Hzue7k-LoI/edit#gid=0)
 
 **Data analysis - workhorse**: [Pivot charts in Google Sheets](https://docs.google.com/spreadsheets/d/1hbQihF-7QmbqN2njg3AJ2b9w3r0gqdPx_Hzue7k-LoI/edit#gid=0)
-
-**Data analysis - online searches**: [Google Trends](https://trends.google.com/trends/explore?date=now%201-H&q=%22machine%20learning%22,singularity,%22artificial%20intelligence%22)
---> [Some basics](https://storage.googleapis.com/gweb-news-initiative-training.appspot.com/upload/GO802_NewsInitiativeLessons_Fundamentals-L04-GoogleTrends_1saYVCP.pdf) on how to use 'Google Trends'
 
 **Data visualization - workhorse**: [Data Wrapper](https://app.datawrapper.de/chart/IZQPX/upload)
 --> [Learn how to create charts with Data Wrapper](https://academy.datawrapper.de/)
@@ -32,13 +28,19 @@ Group 8: Anarchist - Shade 2 --> [Google folder](https://drive.google.com/drive/
 **Data visualization - maps**: [Data Wrapper Maps](https://app.datawrapper.de/create/map)
 --> [Tutorial for symbol map](https://academy.datawrapper.de/article/114-how-to-create-a-symbol-map-in-datawrapper)
 
-**Presenting your findings**: [Google Slides](https://docs.google.com/presentation/d/1hfiChGbkPLZAWg2xutqi4Wr2grtCaIz5datfn8caaww/edit?usp=sharing)
+
+**Data analysis - online searches**: [Google Trends](https://trends.google.com/trends/explore?date=now%201-H&q=%22machine%20learning%22,singularity,%22artificial%20intelligence%22)
+--> [Some basics](https://storage.googleapis.com/gweb-news-initiative-training.appspot.com/upload/GO802_NewsInitiativeLessons_Fundamentals-L04-GoogleTrends_1saYVCP.pdf) on how to use 'Google Trends'
+
+**Presenting your findings**: Please send your chart-link or a screenshot to c.franz@cpc-analytics.com
 
 ## About the data itself
 **What is it that you have data for?**
-* Public perception on salient issues (Google Sheets)
-* Socio-economic indicators (Google Sheets)
-* 
+* Public perception on salient issues (file: Perceptions of people in cities)
+* Socio-economic indicators time series (file: Eurostat - Urban Audit)
+* Regional comparison on socio-economic indicators - two period comparison (file: Regional Monitor  - OECD)
+* Cultural monitoring and human capital
+* CHECK first: Data availability sheet (file: Data availability)
 
 ***
 ### For the future
