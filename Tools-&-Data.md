@@ -1,5 +1,23 @@
 ### For Today
 
+## Choose your folder
+Group 1: Party loyalist - Incumbent --> [Google folder](https://drive.google.com/drive/folders/1jwN0PGbRr3zZvtUZ8QlWe2yzoSLTxCn1?usp=sharing)
+
+Group 2: Party loyalist - Opposition --> [Google folder](https://drive.google.com/drive/folders/1EPrrk175GfjtVvLMvkMwvGnzgGzOEV0e?usp=sharing)
+
+Group 3: Technocrat - Shade 1 --> [Google folder](https://drive.google.com/drive/folders/1oczN71V54bU458zvhdco_BpmvxsdQ-80?usp=sharing)
+
+Group 4: Technocrat - Shade 2 --> [Google folder](https://drive.google.com/drive/folders/1bLnzLx1iDyb77dt2dliNGQg-XXKi-206?usp=sharing)
+
+Group 5: Activist - Climate Change --> [Google folder](https://drive.google.com/drive/folders/12MEyrn98SOH-VC7nsE7vvi9n5W5VjaXg?usp=sharing)
+
+Group 6: Activist - Elderly --> [Google folder](https://drive.google.com/drive/folders/1l8V4-FbEphrB_828R5-XaLTHGsUELFFb?usp=sharing)
+
+Group 7: Anarchist - Shade 1 --> [Google folder](https://drive.google.com/drive/folders/1VDXqwG0gkG_2CW8PGGh3lhStytZiLM4R?usp=sharing)
+
+Group 8: Anarchist - Shade 2 --> [Google folder](https://drive.google.com/drive/folders/19KtDCwHamC3s5WRhID3muLe2S082I0MK?usp=sharing)
+
+
 ## Tools & resources
 **Data**: [Google Sheets File](https://docs.google.com/spreadsheets/d/1hbQihF-7QmbqN2njg3AJ2b9w3r0gqdPx_Hzue7k-LoI/edit#gid=0)
 
